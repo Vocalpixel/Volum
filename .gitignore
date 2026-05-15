@@ -33,6 +33,7 @@ build/
 .metals/
 .bloop/
 .bsp/
+.vibe/
 *.swp
 *.swo
 *~
